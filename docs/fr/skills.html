@@ -214,5 +214,313 @@ body{font-family:Inter,"Segoe UI",ui-sans-serif,system-ui,-apple-system,Arial,sa
 
   </div>
 </section>
-<section class="section"><p class="eyebrow">04 / Domaines d’application</p><h2>Des compétences aux applications</h2><p class="section-intro" style="margin-bottom:14px">Quelques domaines d’application abordés dans les projets, les formations et la pratique professionnelle.</p><div class="application"><span class="tag">Aérospatial et astronomie</span><span class="tag">IA pour la santé</span><span class="tag">Systèmes autonomes</span><span class="tag">Analyse de données métiers</span><span class="tag">Agents intelligents</span><span class="tag">Observation de la Terre</span><span class="tag">Technologies éducatives</span><span class="tag">Systèmes interactifs</span></div></section>
+<!-- 04 / Domaines d’application -->
+
+<style>
+  .applied-domains {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(30px, 5vw, 65px);
+    border-radius: 26px;
+    color: #fff7fc;
+    background:
+      radial-gradient(ellipse at 8% 9%,
+        rgba(135,44,159,.32), transparent 67%),
+      radial-gradient(ellipse at 94% 86%,
+        rgba(100,53,182,.28), transparent 72%),
+      radial-gradient(ellipse at 68% 4%,
+        rgba(240,79,139,.16), transparent 72%),
+      linear-gradient(118deg,
+        #161027, #211337 53%, #151025);
+    border: 1px solid rgba(255,171,201,.25);
+    box-shadow: 0 20px 50px rgba(62,23,78,.15);
+  }
+
+  .applied-domains::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    opacity: .55;
+    background-image:
+      radial-gradient(circle at 7% 18%,
+        #fff0ea 0 1px, transparent 1.6px),
+      radial-gradient(circle at 44% 47%,
+        #ffc6e0 0 1px, transparent 1.7px),
+      radial-gradient(circle at 88% 27%,
+        #ffd4a8 0 1px, transparent 1.8px),
+      radial-gradient(circle at 69% 83%,
+        #f4c5ff 0 1px, transparent 1.6px);
+    background-size:
+      410px 310px, 530px 370px,
+      650px 410px, 490px 360px;
+  }
+
+  .applied-domains .eyebrow {
+    color: #ffb8d5;
+    letter-spacing: .19em;
+  }
+
+  .applied-domains h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(36px, 5vw, 62px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -.055em;
+    color: #fff7fc;
+    margin: 15px 0 22px;
+  }
+
+  .applied-domains h2 span {
+    display: block;
+    background: linear-gradient(110deg,
+      #ffb8d5, #ffd19d 52%, #c7afff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .applied-intro {
+    color: #ddd0e6;
+    font-size: 15px;
+    line-height: 1.75;
+    max-width: 760px;
+    margin-bottom: 30px;
+  }
+
+  .applied-rule {
+    width: 90px;
+    height: 2px;
+    border-radius: 4px;
+    background: linear-gradient(90deg,
+      #ffb8d5, #ffd19d, #c7afff);
+    margin-bottom: 32px;
+  }
+
+  .applied-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid rgba(255,221,245,.22);
+    border-bottom: 1px solid rgba(255,221,245,.22);
+  }
+
+  .applied-group {
+    padding: 26px 24px 28px;
+    min-width: 0;
+  }
+
+  .applied-group:first-child {
+    padding-left: 0;
+  }
+
+  .applied-group:last-child {
+    padding-right: 0;
+  }
+
+  .applied-group + .applied-group {
+    border-left: 1px solid rgba(255,221,245,.19);
+  }
+
+  .applied-group h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -.035em;
+    color: #ffd19d;
+    margin: 0 0 20px;
+  }
+
+  .applied-group:nth-child(2) h3 {
+    color: #c7afff;
+  }
+
+  .applied-group:nth-child(3) h3 {
+    color: #ffb8d5;
+  }
+
+  .applied-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .applied-tag {
+    display: inline-block;
+    border-radius: 999px;
+    border: 1px solid rgba(255,184,213,.23);
+    background: rgba(255,255,255,.055);
+    color: #f0dfef;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 8px 13px;
+    transition: background .25s ease,
+                border-color .25s ease;
+  }
+
+  .applied-tag:hover {
+    background: rgba(255,184,213,.12);
+    border-color: rgba(255,184,213,.45);
+  }
+
+  .applied-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  .applied-cta p {
+    color: #ddd0e6;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 560px;
+    margin: 0;
+  }
+
+  .applied-cta a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 23px;
+    border-radius: 999px;
+    background: linear-gradient(100deg,
+      #ff8f3d 0%, #ef3971 48%, #7c2df4 100%);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 740;
+    text-decoration: none;
+    box-shadow: 0 10px 28px rgba(183,71,141,.28);
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+  }
+
+  .applied-cta a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(183,71,141,.45);
+    text-decoration: none;
+  }
+
+  @media (max-width: 800px) {
+    .applied-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .applied-group,
+    .applied-group:first-child,
+    .applied-group:last-child {
+      padding: 24px 0;
+    }
+
+    .applied-group + .applied-group {
+      border-left: 0;
+      border-top: 1px solid rgba(255,221,245,.19);
+    }
+
+    .applied-group h3 {
+      margin-bottom: 14px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .applied-tag,
+    .applied-cta a {
+      transition: none;
+    }
+    .applied-cta a:hover {
+      transform: none;
+    }
+  }
+</style>
+
+<section class="section applied-domains"
+         id="applications">
+
+  <p class="eyebrow">04 / Domaines d’application</p>
+
+  <h2>Des compétences
+    <span>aux applications.</span>
+  </h2>
+
+  <p class="applied-intro">
+    Domaines d’application représentés dans mes
+    projets techniques, mes formations spécialisées,
+    mes travaux de recherche indépendante
+    et ma pratique professionnelle.
+  </p>
+
+  <div class="applied-rule" aria-hidden="true"></div>
+
+  <div class="applied-grid">
+
+    <div class="applied-group">
+      <h3>Applications scientifiques</h3>
+
+      <div class="applied-tags">
+        <span class="applied-tag">
+          Aérospatial et astronomie
+        </span>
+        <span class="applied-tag">
+          Sciences de la Terre et de l’environnement
+        </span>
+        <span class="applied-tag">
+          Santé et sciences du vivant
+        </span>
+      </div>
+    </div>
+
+    <div class="applied-group">
+      <h3>Systèmes intelligents</h3>
+
+      <div class="applied-tags">
+        <span class="applied-tag">
+          Robotique et systèmes autonomes
+        </span>
+        <span class="applied-tag">
+          Aide intelligente à la décision
+        </span>
+        <span class="applied-tag">
+          Technologies immersives et interactives
+        </span>
+      </div>
+    </div>
+
+    <div class="applied-group">
+      <h3>Entreprise et éducation</h3>
+
+      <div class="applied-tags">
+        <span class="applied-tag">
+          Business intelligence et analyse de données
+        </span>
+        <span class="applied-tag">
+          Technologies éducatives
+        </span>
+        <span class="applied-tag">
+          Découverte de connaissances
+        </span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="applied-cta">
+    <p>
+      Découvrez comment ces compétences se conjuguent
+      dans mes projets, mes travaux de recherche
+      et mes activités professionnelles.
+    </p>
+
+    <a href="/fr/">
+      Découvrir mon portfolio
+      <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+</section>
 <section class="section"><p class="eyebrow">05 / Transparence</p><h2>Sources et méthodologie d’évaluation</h2><div class="panel provenance"><p>Ce profil s’appuie principalement sur les 450 indicateurs de compétences évalués par Udacity, tous classés « Strong » (niveau fort) au 10 décembre 2026. Il est complété par des formations spécialisées et la pratique professionnelle. Les apprentissages en cours sont indiqués séparément.</p><p>Ces indicateurs reflètent des résultats d’évaluation, et non des scores chiffrés de maîtrise.</p></div></section></main><footer class="foot"><span>© S. Palis · Systèmes d’IA, recherche computationnelle et enseignement technique</span><a href="/fr/">Retour au portfolio</a></footer><script>const cards=document.querySelectorAll('.skill-card');document.getElementById('openAll').addEventListener('click',()=>cards.forEach(c=>c.open=true));document.getElementById('closeAll').addEventListener('click',()=>cards.forEach(c=>c.open=false));</script></body></html>
