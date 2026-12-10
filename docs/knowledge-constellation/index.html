@@ -14,13 +14,44 @@
     <meta name="twitter:card" content="summary" />
     <script type="module" crossorigin src="/knowledge-constellation/assets/index-B8L7ufo9.js"></script>
     <link rel="stylesheet" crossorigin href="/knowledge-constellation/assets/index-Jnydp7Ps.css">
+  <style>
+  .portfolio-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .portfolio-nav a {
+    color: #ffb8d5;
+    font-size: 13px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 184, 213, .3);
+    border-radius: 999px;
+    padding: 7px 14px;
+    transition: background .2s ease;
+  }
+
+  .portfolio-nav a:hover {
+    background: rgba(255, 184, 213, .12);
+    color: #fff;
+  }
+</style>
   </head>
   <body>
     <a class="skip-link" href="#explore">Skip constellation</a>
     <div id="app">
       <header class="masthead">
         <div><span class="eyebrow">Education · inquiry · creative work</span><h1>Knowledge <em>Constellation</em></h1><p class="intro">Explore my education, research, software projects, and published writing to discover the connections between them.</p></div>
-        <div class="masthead-side"><span class="folio">01 / constellation</span><p>Connections grounded in documented work</p></div>
+        <div class="masthead-side">
+          <span class="folio">01 / constellation</span>
+          <p>Connections grounded in documented work</p>
+          <nav aria-label="Portfolio navigation" class="portfolio-nav">
+            <a href="/">← Portfolio</a>
+            <a href="/fr/" lang="fr">Version française</a>
+          </nav>
+        </div>
       </header>
       <main id="explore" class="explore">
         <section class="visual" aria-label="Interactive constellation">
