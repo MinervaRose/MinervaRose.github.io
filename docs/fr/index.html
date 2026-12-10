@@ -1479,6 +1479,325 @@ a { color:inherit; }
   }
 }
 
+/* ==============================================
+   v5.8 — Principles / Future Directions
+   Discovery belongs to everyone.
+   Previously approved modules remain unchanged.
+   ============================================== */
+
+.ethos {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 88px 0 94px;
+  color: #fff5fc;
+
+  background:
+    radial-gradient(
+      ellipse 48% 85% at 92% 10%,
+      rgba(184,67,145,.23),
+      transparent 73%
+    ),
+    radial-gradient(
+      ellipse 42% 70% at 6% 96%,
+      rgba(123,47,247,.16),
+      transparent 76%
+    ),
+    radial-gradient(
+      ellipse 35% 48% at 82% 96%,
+      rgba(255,154,90,.085),
+      transparent 80%
+    ),
+    linear-gradient(
+      120deg,
+      #190f28 0%,
+      #30152f 55%,
+      #1b102b 100%
+    );
+
+  border-top: 1px solid rgba(255,171,201,.30);
+  border-bottom: 1px solid rgba(255,187,135,.24);
+}
+
+/* Delicate celestial texture */
+
+.ethos::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: .48;
+
+  background-image:
+    radial-gradient(
+      circle at 12% 21%,
+      rgba(255,212,229,.75) 0 1px,
+      transparent 1.8px
+    ),
+    radial-gradient(
+      circle at 67% 38%,
+      rgba(255,212,177,.65) 0 1px,
+      transparent 1.6px
+    ),
+    radial-gradient(
+      circle at 88% 73%,
+      rgba(224,195,255,.72) 0 1px,
+      transparent 1.6px
+    );
+
+  background-size:
+    460px 350px,
+    570px 420px,
+    690px 470px;
+}
+
+/* Expanding horizons */
+
+.ethos::after {
+  content: "";
+  position: absolute;
+  width: 720px;
+  height: 720px;
+  right: -260px;
+  top: -340px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,181,216,.14);
+
+  box-shadow:
+    0 0 0 65px rgba(255,181,216,.025),
+    0 0 0 135px rgba(255,181,216,.016),
+    0 0 0 210px rgba(255,194,143,.012);
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+.ethos > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Editorial heading */
+
+.ethos .kicker {
+  color: #ffb5d8;
+  letter-spacing: .19em;
+}
+
+.ethos h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 6.6vw, 88px);
+  font-weight: 600;
+  letter-spacing: -.065em;
+  line-height: 1.04;
+  color: #fff5fc;
+  margin: 18px 0 34px;
+  max-width: 1000px;
+}
+
+.ethos h2 em {
+  color: #ff9fce;
+  font-weight: inherit;
+  font-style: italic;
+
+  background: linear-gradient(
+    100deg,
+    #ff8bc5,
+    #ffc28f 56%,
+    #c5a2ff
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Manifesto */
+
+.ethos-manifesto {
+  max-width: 850px;
+}
+
+.ethos-lead {
+  color: #fff1fa;
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.58;
+  font-weight: 600;
+  margin: 0 0 25px;
+}
+
+.ethos-paragraph {
+  color: #e1d1e8;
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.85;
+  margin: 0 0 20px;
+}
+
+/* Central conviction */
+
+.ethos-conviction {
+  border-left: 2px solid #ff9fce;
+  padding: 4px 0 4px 23px;
+  margin: 29px 0;
+
+  color: #fff1fa;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(21px, 2.4vw, 29px);
+  line-height: 1.48;
+  letter-spacing: -.025em;
+}
+
+/* Closing invitation */
+
+.ethos-closing {
+  color: #fff0fa;
+  font-size: clamp(18px, 1.8vw, 22px);
+  line-height: 1.65;
+  font-weight: 600;
+  margin: 31px 0 0;
+}
+
+/* Four guiding principles */
+
+.ethos-principles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+
+  margin-top: 40px;
+  padding: 27px 0;
+  border-top: 1px solid rgba(255,221,245,.19);
+  border-bottom: 1px solid rgba(255,221,245,.19);
+}
+
+.ethos-principle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f4ddeb;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.ethos-principle svg {
+  color: #ffb5d8;
+  width: 25px;
+  height: 25px;
+  flex: none;
+}
+
+/* Discreet conceptual research reference */
+
+.ethos-research {
+  max-width: 850px;
+  margin-top: 34px;
+}
+
+.ethos-research .overline {
+  color: #d6a5ca;
+  font-size: 10px;
+  letter-spacing: .17em;
+}
+
+.ethos-research h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  font-weight: 600;
+  color: #fff4fc;
+  margin: 10px 0 9px;
+}
+
+.ethos-research p {
+  color: #d9c8e2;
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0 0 15px;
+  max-width: 700px;
+}
+
+.ethos-paper {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #ffb5d8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,181,216,.42);
+  padding-bottom: 4px;
+  transition: color .2s ease;
+}
+
+.ethos-paper:hover {
+  color: #ffcda7;
+}
+
+.ethos-paper:focus-visible {
+  outline-color: #ffb5d8;
+}
+
+.ethos-paper svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+/* Responsive layout */
+
+@media (max-width: 840px) {
+  .ethos {
+    padding: 72px 0 78px;
+  }
+
+  .ethos-principles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ethos {
+    padding: 60px 0 64px;
+  }
+
+  .ethos h2 {
+    font-size: clamp(43px, 10.5vw, 60px);
+    margin-bottom: 26px;
+  }
+
+  .ethos-conviction {
+    padding-left: 17px;
+  }
+
+  .ethos-principles {
+    gap: 20px 12px;
+  }
+
+  .ethos-principle {
+    font-size: 12px;
+    gap: 9px;
+  }
+
+  .ethos-principle svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .ethos::after {
+    right: -470px;
+    opacity: .65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ethos-paper {
+    transition: none;
+  }
+}
+
+
 </style><link href="https://minervarose.github.io/fr/" rel="canonical"/><link href="https://minervarose.github.io/fr/" hreflang="fr" rel="alternate"/><link href="https://minervarose.github.io/" hreflang="en" rel="alternate"/>
 </head>
 <body>
@@ -1949,6 +2268,249 @@ a { color:inherit; }
 </div>
 </div>
 </section>
+
+<!-- ==========================================
+     v5.8 FR — Principes / Perspectives
+     La découverte à la portée de tous.
+     ========================================== -->
+
+<section id="principles"
+         class="section ethos"
+         aria-labelledby="ethos-heading">
+
+  <div class="container">
+
+    <!-- En-tête éditorial -->
+
+    <div class="reveal">
+
+      <span class="kicker">
+        Principes / Perspectives
+      </span>
+
+      <h2 id="ethos-heading">
+        La découverte à la portée <em>de tous.</em>
+      </h2>
+
+    </div>
+
+    <!-- Déclaration de principes -->
+
+    <div class="ethos-manifesto reveal">
+
+      <p class="ethos-lead">
+        Jamais le savoir n’a été aussi accessible.
+        Il me semble aujourd’hui possible d’aller plus loin :
+        rendre également plus accessible la participation
+        à sa construction.
+      </p>
+
+      <p class="ethos-conviction">
+        Le talent, la curiosité et l’imagination ne sont
+        l’apanage ni des institutions prestigieuses,
+        ni des disciplines établies, ni des parcours
+        conventionnels. La possibilité de contribuer
+        au savoir ne devrait pas l’être davantage.
+      </p>
+
+      <p class="ethos-paragraph">
+        C’est précisément ce qui me passionne dans
+        l’intelligence artificielle : au-delà de
+        l’automatisation, sa capacité à ouvrir de nouvelles
+        perspectives, à rapprocher les disciplines,
+        à stimuler l’ingéniosité humaine et à rendre
+        accessibles des questions que l’on n’aurait
+        peut-être jamais envisagé d’explorer.
+      </p>
+
+      <p class="ethos-paragraph">
+        Cette ambition technologique s’accompagne
+        nécessairement d’une exigence de responsabilité.
+        Je souhaite contribuer à la conception de systèmes
+        ouverts à l’examen critique, qui reconnaissent
+        l’incertitude, préservent l’autonomie intellectuelle
+        et maintiennent le jugement humain au cœur
+        des décisions à forts enjeux.
+      </p>
+
+      <p class="ethos-closing">
+        Il reste tant à découvrir.
+        Imaginons ce que nous pourrions accomplir
+        si davantage de personnes avaient la possibilité
+        d’y contribuer.
+      </p>
+
+    </div>
+
+    <!-- Quatre principes directeurs -->
+
+    <div class="ethos-principles reveal"
+         role="list"
+         aria-label="Principes directeurs">
+
+      <!-- 01 — Ouverture du savoir -->
+
+      <div class="ethos-principle" role="listitem">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+          <path d="M12 7c-3-3-7-3-10-2v15
+                   c4-1 7-1 10 2
+                   c3-3 6-3 10-2V5
+                   c-3-1-7-1-10 2z"/>
+          <path d="M12 7v15"/>
+          <path d="M5 9c2-.2 3.5.2 4.5 1
+                   M5 13c2-.2 3.5.2 4.5 1
+                   M15 10c1-.8 2.5-1.2 4.5-1
+                   M15 14c1-.8 2.5-1.2 4.5-1"/>
+
+        </svg>
+
+        <span>Ouverture du savoir</span>
+
+      </div>
+
+      <!-- 02 — Autonomie intellectuelle -->
+
+      <div class="ethos-principle" role="listitem">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+          <path d="M9 18h6M10 22h4"/>
+          <path d="M9 15c0-2-4-3-4-7
+                   a7 7 0 0 1 14 0
+                   c0 4-4 5-4 7z"/>
+          <path d="M12 3v3
+                   M8 8l4 4 4-4
+                   M12 12v3"/>
+
+        </svg>
+
+        <span>Autonomie intellectuelle</span>
+
+      </div>
+
+      <!-- 03 — Innovation responsable -->
+
+      <div class="ethos-principle" role="listitem">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+          <path d="M12 2l9 4v6
+                   c0 5-3.5 8-9 10
+                   c-5.5-2-9-5-9-10V6z"/>
+          <path d="M8 12l3 3 5-6"/>
+
+        </svg>
+
+        <span>Innovation responsable</span>
+
+      </div>
+
+      <!-- 04 — Découverte collaborative -->
+
+      <div class="ethos-principle" role="listitem">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+          <path d="M12 12L5 5
+                   M12 12l7-7
+                   M12 12l7 7
+                   M12 12l-7 7"/>
+
+          <circle cx="12" cy="12" r="3"/>
+          <circle cx="4" cy="4" r="2.5"/>
+          <circle cx="20" cy="4" r="2.5"/>
+          <circle cx="20" cy="20" r="2.5"/>
+          <circle cx="4" cy="20" r="2.5"/>
+
+        </svg>
+
+        <span>Découverte collaborative</span>
+
+      </div>
+
+    </div>
+
+    <!-- Piste de recherche conceptuelle -->
+
+    <div class="ethos-research reveal">
+
+      <span class="overline">
+        Une piste de recherche
+      </span>
+
+      <h3>Youzetia</h3>
+
+      <p>
+        Un projet de recherche conceptuelle indépendant
+        explorant la manière dont les environnements
+        numériques pourraient élargir la participation
+        à la recherche collaborative et à la construction
+        du savoir.
+      </p>
+
+      <a class="ethos-paper"
+         href="https://doi.org/10.5281/zenodo.24898060"
+         target="_blank"
+         rel="noopener noreferrer"
+         hreflang="en">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+          <path d="M14 2H6a2 2 0 0 0-2 2v16
+                   a2 2 0 0 0 2 2h12
+                   a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h8"/>
+
+        </svg>
+
+        <span>
+          Manuscrit de recherche en anglais &middot; Zenodo
+        </span>
+
+        <span aria-hidden="true">&nearr;</span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Fin v5.8 FR — Principes / Perspectives -->
+
 <section aria-labelledby="writing-heading" class="section writing writing-editorial" id="writing">
 <div class="container writing-layout">
 <div class="writing-introduction reveal">
