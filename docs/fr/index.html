@@ -1247,6 +1247,238 @@ a { color:inherit; }
   }
 }
 
+/* ==============================================
+   v5.7 — External Recognition
+   Dark editorial treatment inspired by v5.2.
+   Previously approved sections remain unchanged.
+   ============================================== */
+
+.recognition {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 66px 0 74px;
+  color: #fff7fc;
+
+  background:
+    radial-gradient(
+      ellipse 60% 90% at 8% 9%,
+      rgba(135,44,159,.32),
+      transparent 67%
+    ),
+    radial-gradient(
+      ellipse 50% 105% at 94% 86%,
+      rgba(100,53,182,.28),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 29% 67% at 68% 4%,
+      rgba(240,79,139,.16),
+      transparent 72%
+    ),
+    linear-gradient(
+      118deg,
+      #161027 0%,
+      #211337 53%,
+      #151025 100%
+    );
+
+  border-top: 1px solid rgba(255,171,201,.35);
+  border-bottom: 1px solid rgba(255,187,135,.24);
+}
+
+/* Subtle celestial background */
+
+.recognition::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .4;
+  z-index: -1;
+
+  background-image:
+    radial-gradient(
+      circle at 7% 18%,
+      rgba(255,239,234,.78) 0 1px,
+      transparent 1.6px
+    ),
+    radial-gradient(
+      circle at 44% 47%,
+      rgba(255,198,224,.62) 0 1px,
+      transparent 1.7px
+    ),
+    radial-gradient(
+      circle at 88% 27%,
+      rgba(255,212,168,.66) 0 1px,
+      transparent 1.8px
+    ),
+    radial-gradient(
+      circle at 69% 83%,
+      rgba(244,197,255,.64) 0 1px,
+      transparent 1.6px
+    );
+
+  background-size:
+    410px 310px,
+    530px 370px,
+    650px 410px,
+    490px 360px;
+}
+
+/* Discreet orbital detail */
+
+.recognition::after {
+  content: "";
+  position: absolute;
+  right: -300px;
+  top: -390px;
+  width: 760px;
+  height: 760px;
+  border: 1px solid rgba(255,183,209,.10);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 70px rgba(251,174,207,.015),
+    0 0 0 142px rgba(251,174,207,.014);
+  transform: rotate(-25deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.recognition > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Section heading */
+
+.recognition .kicker {
+  color: #ffc0dc;
+  letter-spacing: .19em;
+}
+
+.recognition h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(43px, 4.8vw, 64px);
+  font-weight: 600;
+  letter-spacing: -.06em;
+  line-height: 1.08;
+  color: #fff8ff;
+  margin-top: 11px;
+  text-shadow: 0 0 45px rgba(255,145,206,.18);
+}
+
+.recognition .section-heading {
+  margin-bottom: 30px;
+}
+
+.recognition .section-note {
+  max-width: 420px;
+  color: #e3d6eb;
+  font-size: 15px;
+  line-height: 1.74;
+}
+
+/* Editorial link list */
+
+.recognition-list {
+  border-top: 1px solid rgba(255,221,245,.22);
+}
+
+.recognition-link {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 24px;
+  align-items: start;
+  gap: 16px;
+  padding: 23px 4px;
+  border-bottom: 1px solid rgba(255,221,245,.17);
+  text-decoration: none;
+  transition: background .2s ease, padding .2s ease;
+}
+
+.recognition-link:hover,
+.recognition-link:focus-visible {
+  background: rgba(255,192,220,.045);
+}
+
+.recognition-link:focus-visible {
+  outline-color: #ffc0dc;
+}
+
+.recognition-link:hover {
+  padding-left: 12px;
+}
+
+/* Document and video pictograms */
+
+.recognition-icon {
+  width: 23px;
+  height: 23px;
+  margin-top: 4px;
+  color: #ffb8d5;
+}
+
+/* Publication titles */
+
+.recognition-title {
+  display: block;
+  color: #fff7fc;
+  font-size: clamp(17px, 1.8vw, 21px);
+  font-weight: 710;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+}
+
+.recognition-link:hover .recognition-title {
+  color: #ffc0dc;
+}
+
+/* Editorial descriptions */
+
+.recognition-description {
+  display: block;
+  margin-top: 6px;
+  color: #ddd0e6;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.recognition-arrow {
+  width: 20px;
+  height: 20px;
+  margin-top: 5px;
+  color: #ffb8d5;
+  justify-self: end;
+}
+
+/* Mobile adaptation */
+
+@media (max-width: 600px) {
+  .recognition {
+    padding: 50px 0 55px;
+  }
+
+  .recognition h2 {
+    font-size: clamp(40px, 10vw, 54px);
+  }
+
+  .recognition-link {
+    grid-template-columns: 23px minmax(0, 1fr) 18px;
+    gap: 11px;
+    padding: 20px 0;
+  }
+
+  .recognition-link:hover {
+    padding-left: 0;
+  }
+
+  .recognition-icon,
+  .recognition-arrow {
+    width: 19px;
+    height: 19px;
+  }
+}
+
 </style><link href="https://minervarose.github.io/fr/" rel="canonical"/><link href="https://minervarose.github.io/fr/" hreflang="fr" rel="alternate"/><link href="https://minervarose.github.io/" hreflang="en" rel="alternate"/>
 </head>
 <body>
@@ -1460,6 +1692,217 @@ a { color:inherit; }
 </div>
 </div>
 </section>
+
+<!-- ==========================================
+     v5.7 FR — Regards extérieurs
+     ========================================== -->
+
+<section id="featured-in"
+         class="section recognition"
+         aria-labelledby="recognition-heading">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <span class="kicker">Articles / Entretien</span>
+        <h2 id="recognition-heading">Regards extérieurs</h2>
+      </div>
+
+      <p class="section-note">
+        Quelques articles et un extrait de table ronde
+        publiés par Udacity, organisme de formation
+        technologique en ligne, autour de mes projets
+        et de mon parcours. Ressources en anglais.
+      </p>
+    </div>
+
+    <div class="recognition-list reveal">
+
+      <!-- 01 — IA agentique et éducation -->
+
+      <a class="recognition-link"
+         href="https://www.udacity.com/blog/udacity-agentic-ai-review-what-graduates-actually-built/"
+         target="_blank"
+         rel="noopener noreferrer"
+         hreflang="en">
+
+        <svg class="recognition-icon"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h8"/>
+        </svg>
+
+        <span>
+          <span class="recognition-title">
+            IA agentique et apprentissage adaptatif
+          </span>
+          <span class="recognition-description">
+            Orchestration multi-agents et conception
+            d’un tuteur numérique d’éducation civique.
+          </span>
+        </span>
+
+        <svg class="recognition-arrow"
+             viewBox="0 0 24 24"
+             fill="none"
+             aria-hidden="true">
+          <path d="M5 18L18 5M7 5h11v11"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+
+      </a>
+
+      <!-- 02 — MSc AI / Applications aérospatiales -->
+
+      <a class="recognition-link"
+         href="https://www.udacity.com/blog/what-its-actually-like-to-earn-a-masters-in-ai-online/"
+         target="_blank"
+         rel="noopener noreferrer"
+         hreflang="en">
+
+        <svg class="recognition-icon"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h8"/>
+        </svg>
+
+        <span>
+          <span class="recognition-title">
+            Intelligence artificielle et applications aérospatiales
+          </span>
+          <span class="recognition-description">
+            Projet de fin de master : détection d’anomalies,
+            gestion de l’incertitude et aide à la décision
+            avec supervision humaine.
+          </span>
+        </span>
+
+        <svg class="recognition-arrow"
+             viewBox="0 0 24 24"
+             fill="none"
+             aria-hidden="true">
+          <path d="M5 18L18 5M7 5h11v11"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+
+      </a>
+
+      <!-- 03 — Extrait vidéo -->
+
+      <a class="recognition-link"
+         href="https://www.youtube.com/watch?v=F2ItY_qq_M8"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <svg class="recognition-icon"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M10 8l6 4-6 4z"/>
+        </svg>
+
+        <span>
+          <span class="recognition-title">
+            &laquo; <span lang="en">I'm in awe at what I made</span>
+            &raquo; &mdash; Extrait d’une table ronde
+          </span>
+          <span class="recognition-description">
+            Un regard personnel sur l’apprentissage,
+            la découverte et l’enthousiasme de concevoir
+            un système d’IA pour des applications
+            aérospatiales.
+          </span>
+        </span>
+
+        <svg class="recognition-arrow"
+             viewBox="0 0 24 24"
+             fill="none"
+             aria-hidden="true">
+          <path d="M5 18L18 5M7 5h11v11"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+
+      </a>
+
+      <!-- 04 — IA et processus métiers -->
+
+      <a class="recognition-link"
+         href="https://www.udacity.com/ai-marketing"
+         target="_blank"
+         rel="noopener noreferrer"
+         hreflang="en">
+
+        <svg class="recognition-icon"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h8"/>
+        </svg>
+
+        <span>
+          <span class="recognition-title">
+            IA appliquée aux processus métiers
+          </span>
+          <span class="recognition-description">
+            Participation aux bêta-tests du programme
+            AI Marketer : automatisation, flux de travail
+            et place du jugement humain.
+          </span>
+        </span>
+
+        <svg class="recognition-arrow"
+             viewBox="0 0 24 24"
+             fill="none"
+             aria-hidden="true">
+          <path d="M5 18L18 5M7 5h11v11"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Fin v5.7 FR — Regards extérieurs -->
+
 <section aria-labelledby="research-heading" class="section research research-editorial" id="research">
 <div class="container research-layout">
 <div class="research-foreword reveal">
